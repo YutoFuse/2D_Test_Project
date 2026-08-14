@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 2158663228083895620}
   - component: {fileID: 5965043939531268499}
   - component: {fileID: 7529338804453022934}
+  - component: {fileID: -1632100243414378001}
   m_Layer: 0
   m_Name: StartCircle
   m_TagString: Untagged
@@ -156,3 +157,17 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &-1632100243414378001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2047136672453937748}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 629197a9b2f7a1b4391f5a8a968465eb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameStart
+  _power: 4
+  _layoutDominos: []
