@@ -33,7 +33,7 @@ public class GameStart : MonoBehaviour
             _isStart = true;
             _rb.simulated = true;
 
-            Vector2 forceDirection = new Vector2(1f, 1f).normalized;
+            Vector2 forceDirection = new Vector2(3f, 3f).normalized;
             _rb.AddForce(forceDirection * _power, ForceMode2D.Impulse);
         }
     }
